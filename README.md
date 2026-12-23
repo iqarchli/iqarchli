@@ -8,4 +8,7 @@ Senior UX Designer based in Mannheim, Germany. I design complex B2B software wor
 
 One recent build: an icon manager that keeps Figma-created icons up to date for design system managers, with a team display showing overall icon-library health, refreshed weekly before standup.
 
+**Technical:** React, JavaScript, Node.js, npm, REST API consumption, AngularJS, Azure DevOps — comfortable reading code, wiring prototypes to real APIs, and pairing with engineers. Research tooling: Maze, Marvin.
+**Languages:** Arabic and French native, English professional, German B1–B2.
+
 Portfolio: https://iqarchli.github.io · LinkedIn: https://www.linkedin.com/in/ismailqarchli/
